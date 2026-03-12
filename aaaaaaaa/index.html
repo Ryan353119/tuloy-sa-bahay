@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        *{
+            font-family: 'segoe UI';
+        }
+        .parent-nav{
+            background-color: #2c3e50;
+            display: flex;
+            color: white;
+            padding: 10px 15px;
+            justify-content: space-between;
+        }
+        .child-nav{
+            border: none;
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+        .parent-head{
+            
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('building (1).png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            
+            
+             
+            
+        }
+        .child-head{
+           
+            height: 200px;
+            width: 400px;
+        }
+        .grand-child-head{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .button-head{
+            background-color: lightblue;
+            
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+        .child-section{
+            border: 1px solid gray;
+            border-radius: 20px;
+            padding: 10px 15px;
+        }
+        .parent-section{
+            display: flex;
+            justify-content: space-between;
+            padding-top: 50px;
+            padding-left: 40px;
+            padding-right: 40px;
+            padding-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="parent-nav">
+        <div class="child-nav">picture logo</div>
+        <div>
+        <a href="" class="nav-link" > home</a>
+        <a href="" class="nav-link" > lesson</a>
+        <a href="" class="nav-link" > about</a>
+        </div>
+
+    </nav>
+
+    <header class="parent-head">
+        <div class="child-head">
+          <h1 style="text-align: center;">Welcome to CCST</h1>
+          <p style="text-align: center;">Learn HTML and CSS through hands on practice</p>
+          <div class="grand-child-head">
+            <button class="button-head"> Get started</button>
+          </div>
+        </div>
+    </header>
+
+    <section class="parent-section">
+        <div class="child-section">
+            <h3>Structure</h3>
+            <p>HTML provides the skeleton of website</p>
+         </div>
+        <div class="child-section"> 
+            <h3>Style</h3>
+            <p>CSS brings the design of life</p>
+        </div>
+        <div class="child-section"> 
+            <h3>Layout</h3>
+            <p>Flexbox make it easy align elements</p>
+        </div>
+    </section>
+
+    <footer style="background-color: #2c3e50;">
+        <p style="text-align: center;">CCST website</p>
+    </footer>
+</body>
+</html>
